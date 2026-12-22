@@ -1,13 +1,12 @@
-<script> cdnjs.cloudflare.com/ajax/libs/tone/14.7.12/Tone.js <\script> 
 
 console.clear();
 
 // Loads two drumstick sounds from my github
 var A = new Tone.Player({	
-  'url': "https://raw.githubusercontent.com/sam-holmes2/Sam-s-Accelerating-Metronome/Audio/Drum_Stick_A.mp3",
+  'url': "Drum_Stick_A.mp3",
 }).toMaster();
 var F = new Tone.Player({
-  'url': "https://raw.githubusercontent.com/sam-holmes2/Sam-s-Accelerating-Metronome/Audio/Drum_Stick_F.mp3",
+  'url': "Drum_Stick_F.mp3",
 }).toMaster();
 document.getElementById("remaining").defaultValue = "0";
 

@@ -1,4 +1,8 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="origin">
 	<title>Sam's Accelerating Metronome</title>
   <link rel="stylesheet" href="metronome.css">
@@ -8,7 +12,7 @@
     <div>
       <div class="row">
         <div class="col-l">
-          <label  for="Initial (BPM)">Initial (BPM)</label>
+          <label for="init_bpm">Initial (BPM)</label>
         </div>
         <div class="col-75">
           <input id='init_bpm' class='inp_buttons' type='number' value='120' placeholder='120'>
@@ -33,7 +37,7 @@
 
       <div class="row">
         <div class="col-l">
-          <label for="start">Current BPM: <span id='current_bpm'>150</span></label>
+          <label>Current BPM: <span id='current_bpm'>150</span></label>
         </div>
         <div class="col-75"> <button id='start' class='control' onclick='start()'>Start</button>
         </div>
@@ -41,15 +45,17 @@
       
       <div class="row">
         <div class="col-l">
-          <label for="stop">Remaining Time: <span id="remaining">0 </span></label>
+          <label>Remaining Time: <span id="remaining">0 </span></label>
         </div>
           <button id='stop' class='control' onclick='stop()'>Stop</button>
-        </div>
       </div>  
     
     </div>
   </div>
 
+  <p><a href="https://samuelsmanuals.com" style="color: #1ED760">Samuel's Manuals</a></p>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.12/Tone.js" integrity="sha384-OZ3LRELauthqckBVgSPTSfMII6X5TuxGXIVP+sdgB5MYXDnJAP+84vay57K9GpDg" crossorigin="anonymous"></script>
   <script src="metronome.js"></script>
 </body>
+</html>

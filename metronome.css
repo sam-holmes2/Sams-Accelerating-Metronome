@@ -69,3 +69,13 @@ button:hover {
     text-align:center;
   }
 }
+
+/* Let the page scroll when the last row falls below a small screen */
+html, body {
+  overflow: auto;
+}
+
+/* 16px stops iPhones zooming in when a number is tapped */
+input[type=number] {
+  font-size: 16px;
+}
